@@ -70,3 +70,8 @@ EOSCpilot has produced a first draft of the strategy and recommendations to help
 * Demonstrate the applicability of these recommendations by implementing them in real use cases to allow users services to find and access data.
 
 The study has explored research data resources which organize their data records in datasets. The description of records tends to be specific for each discipline, but the description of the dataset itself is quite similar, therefore the report proposes a simple metadata guideline to allow EOSC users and services to find and access data, based on a number of common properties, found across diverse scientific disciplines.
+
+# Tooling for ontology building from csv
+https://github.com/edamontology/edamontology/issues/395
+
+From speaking with @simonjupp, there's some nice tooling for ontology building from csv, which def. should consider to use by thematic editors / community revision of EDAM in thematic areas. See https://github.com/echinoderm-ontology/ecao_ontology/tree/master/src/templates.
