@@ -37,6 +37,9 @@ Jon says ...
 "A tool could be developed to pull up a random sample of such sentences, Sort of a "unit test" for EDAM concepts, where a unit test is a human readable sentence"
 
 # Use of EDAM wrt GO, SO _etc._ 
+
+https://github.com/edamontology/edamontology/issues/369
+
 Matus says (from RostLab meeting 2016):
 
 
