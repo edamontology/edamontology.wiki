@@ -15,3 +15,8 @@ The tools used for the snakemake workflows are widely used tools, e.g. bowtie, b
 Two threads for possible actions:
 1) test how sample workflows can be entered as workflow entries in bio.tools
 2) scope how bio.tools IDs and EDAM Format annotations could be applied to snakemake
+
+# EDAM & SourceData
+see https://github.com/edamontology/edamontology/issues/521
+Is there scope for EDAM integration with SourceData (platform for researchers and publishers to make their papers discoverable based on their data content - it is supported by SIB and various journals)
+http://sourcedata.embo.org/
