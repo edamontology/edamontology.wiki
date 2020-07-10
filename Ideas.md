@@ -1,6 +1,8 @@
 Use this page as a notepad for ideas that are not yet actionable.
 
 # EDAM & Snakemake
+see https://github.com/edamontology/edamontology/issues/523
+
 Snakemake is a simple workflow management system for specifying and evoking workflows in a python environment: https://bitbucket.org/snakemake/snakemake/wiki/Home.  It uses a rules-based system for combining tools, based on named tools and defined inputs and outputs. But these details are specific to a local snakemake installation.
 
 Could a combination of bio.tools IDs plus EDAM Format annotations, help to standardise the description of tools/rules in snakemake, and make snakemake workflows more portable / shareable.
