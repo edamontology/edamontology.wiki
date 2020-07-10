@@ -26,3 +26,12 @@ http://sourcedata.embo.org/
 https://github.com/edamontology/edamontology/issues/519
 
 [Webulous ](https://github.com/EBISPOT/webulous) could be used to create EDAM extensions (or modifications?) from spreadsheets, and [RightField ](https://rightfield.org.uk/) to generate Excel spreadsheet templates embedded with EDAM, for curation purposes.
+
+# Using inferred sentences to validate conceptual integrity
+https://github.com/edamontology/edamontology/issues/366
+
+Dan says (ages ago :) )
+"Sentences that can be formally 'reasoned' from the ontology should make semantic sense. i.e. the right type of 'types' should be used to link concepts, such as "'Gibbs sampling' /is a/ 'Statistical method'". Sounds dumb, but I bet we can get some weird / unexpected constructions."
+
+Jon says ...
+"A tool could be developed to pull up a random sample of such sentences, Sort of a "unit test" for EDAM concepts, where a unit test is a human readable sentence"
