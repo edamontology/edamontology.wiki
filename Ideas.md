@@ -22,4 +22,5 @@ Is there scope for EDAM integration with SourceData (platform for researchers an
 http://sourcedata.embo.org/
 
 # Webulous and Rightfield
+see https://github.com/edamontology/edamontology/issues/519
 [Webulous ](https://github.com/EBISPOT/webulous) could be used to create EDAM extensions (or modifications?) from spreadsheets, and [RightField ](https://rightfield.org.uk/) to generate Excel spreadsheet templates embedded with EDAM, for curation purposes.
