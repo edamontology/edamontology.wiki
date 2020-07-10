@@ -35,3 +35,17 @@ Dan says (ages ago :) )
 
 Jon says ...
 "A tool could be developed to pull up a random sample of such sentences, Sort of a "unit test" for EDAM concepts, where a unit test is a human readable sentence"
+
+# Use of EDAM wrt GO, SO _etc._ 
+Matus says (from RostLab meeting 2016):
+
+
+" _For a subset X of sequence features and properties from SO, there are concepts among operations in EDAM in form similar to “x(from X) (classification|prediction)”._
+* _For another subset Y of sequence features and properties from SO, there are concepts among data in EDAM in form similar to “y(from Y) (classification|prediction) (report|record)”._
+* _Examples missing in either X or Y or both (that are relevant for PredictProtein) are e.g. some specific kinds of protein structure: disorder, coiled-coils, and various 2ndary structure elements (see Protein Secondary Structure on Wikipedia)_
+* _It would be more maintainable (both wrt EDAM and the Tools Registry annotations and any other annotations) to use EDAM concepts like “Biopolymer feature (inference|record)” plus a corresponding SO concept._
+* _Another somewhat related issue is for example biological function{versus}GO concepts (report|record|inference|classification|prediction){,1}_
+  - _Which of the related concepts should be EDAM?_
+  - _Would using generic EDAM concepts plus a corresponding GO concept work here?_
+  - _What about other aspects and ontologies/taxonomies: environment, taxon, phenotype, … ?_
+
