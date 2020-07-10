@@ -1,7 +1,7 @@
 Use this page as a notepad for ideas that are not yet actionable.
 
 # Snakemake
-see https://github.com/edamontology/edamontology/issues/523
+https://github.com/edamontology/edamontology/issues/523
 
 Snakemake is a simple workflow management system for specifying and evoking workflows in a python environment: https://bitbucket.org/snakemake/snakemake/wiki/Home.  It uses a rules-based system for combining tools, based on named tools and defined inputs and outputs. But these details are specific to a local snakemake installation.
 
@@ -17,12 +17,12 @@ Two threads for possible actions:
 2) scope how bio.tools IDs and EDAM Format annotations could be applied to snakemake
 
 # SourceData
-see https://github.com/edamontology/edamontology/issues/521
+https://github.com/edamontology/edamontology/issues/521
 
 Is there scope for EDAM integration with SourceData (platform for researchers and publishers to make their papers discoverable based on their data content - it is supported by SIB and various journals)
 http://sourcedata.embo.org/
 
 # Webulous and Rightfield
-see https://github.com/edamontology/edamontology/issues/519
+https://github.com/edamontology/edamontology/issues/519
 
 [Webulous ](https://github.com/EBISPOT/webulous) could be used to create EDAM extensions (or modifications?) from spreadsheets, and [RightField ](https://rightfield.org.uk/) to generate Excel spreadsheet templates embedded with EDAM, for curation purposes.
