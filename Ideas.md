@@ -52,3 +52,21 @@ Matus says (from RostLab meeting 2016):
   - _Would using generic EDAM concepts plus a corresponding GO concept work here?_
   - _What about other aspects and ontologies/taxonomies: environment, taxon, phenotype, … ?_
 
+# EOSC / EDMI metadata guidelines
+https://github.com/edamontology/edamontology/issues/379
+
+See https://eosc-edmi.github.io/properties
+
+EDAM is directly relevant, e.g. to *format* and *scientificType*
+
+Background info follows ....
+
+https://eoscpilot.eu/edmi-metadata-guidelines
+https://eosc-edmi.github.io/properties
+EOSCpilot has produced a first draft of the strategy and recommendations to help users and services to find and access datasets across several scientific disciplines. This strategy relies on three main ideas:
+
+* Agreeing on a common and minimum dataset metadata properties to be exposed by data resources (following evaluation of existing metadata models and APIs).
+* Supporting a coordinated ecosystem of dataset metadata catalogues working together to efficiently manage and exchange their metadata.
+* Demonstrate the applicability of these recommendations by implementing them in real use cases to allow users services to find and access data.
+
+The study has explored research data resources which organize their data records in datasets. The description of records tends to be specific for each discipline, but the description of the dataset itself is quite similar, therefore the report proposes a simple metadata guideline to allow EOSC users and services to find and access data, based on a number of common properties, found across diverse scientific disciplines.
